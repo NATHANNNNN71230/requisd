@@ -1,0 +1,16 @@
+.animated-text {
+  display: inline-block;
+  overflow: hidden;
+}
+
+.animated-text span {
+  display: inline-block;
+  transform: translateY(30px);
+  opacity: 0;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.animated-text.is-revealed span {
+  transform: translateY(0);
+  opacity: 1;
+}
